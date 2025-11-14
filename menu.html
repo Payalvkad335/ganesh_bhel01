@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ganesh Bhel</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/png" href="images/logo2.png" />
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">
+      <img src="images/logo2.png" alt="Ganesh Bhel Logo" />
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="contact.html">Contact</a></li> 
+    </ul>
+    <div class="hamburger">&#9776;</div>
+  </nav>
+
+  <script>
+  const hamburger = document.querySelector('.hamburger');
+  const navLinks = document.querySelector('.nav-links');
+
+  // Toggle the mobile menu
+  hamburger.addEventListener('click', () => {
+    navLinks.classList.toggle('active');
+  });
+
+  // Close the menu when a link is clicked
+  document.querySelectorAll('.nav-links a').forEach(link => {
+    link.addEventListener('click', () => {
+      navLinks.classList.remove('active');
+    });
+  });
+</script>
+
+  
+    <!-- Full Menu Section -->
+<section class="menu-section" id="menu">
+  <h1 class="menu-title">Ganesh Bhel Menu</h1>
+
+  <div class="menu-categories">
+
+    <!-- 🥤 Pani Puri Section -->
+    <div class="menu-category">
+      <div class="menu-header">
+        <img src="images/panipuri.png" alt="Pani Puri">
+        <h2 style="font-family: cursive;">Pani Puri</h2>
+      </div>
+      <ul class="menu-list" style="font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;">
+        <li><span>Pani Puri</span><span>₹30</span></li>
+        <li><span>Spl.Bundi Pani Puri</span><span>₹30</span></li>
+        <li><span>spl.Pani Puri Family Pack</span><span>₹250</span></li>
+        <li><span>spl.Aloo Pani Puri</span><span>₹30</span></li>
+      </ul>
+    </div>
+
+    <!-- 🍲 Bhel Section -->
+    <div class="menu-category">
+      <div class="menu-header">
+        <img src="images/olibhel.png" alt="Bhel Puri">
+        <h2 style="font-family: cursive;">Bhel</h2>
+      </div>
+      <ul class="menu-list" style="font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;">
+        <li><span>Oli Bhel</span><span>₹50</span></li>
+        <li><span>Spl.Farsan Bhel</span><span>₹70</span></li>
+        <li><span>Spl.Samosa Bhel</span><span>₹70</span></li>
+        <li><span>Bombay Bhel</span><span>₹70</span></li>
+        <li><span>Dahi Bhel</span><span>₹70</span></li>
+        <li><span>Ragada Bhel</span><span>₹70</span></li>
+        <li><span>Bhadang Bhel</span><span>₹70</span></li>
+        <li><span>Spl.Cheese Bhel</span><span>₹80</span></li>
+      </ul>
+    </div>
+
+    <!-- 🍛 Chaat Section 1 -->
+    <div class="menu-category">
+      <div class="menu-header">
+        <img src="images/samosachat.png" alt="Samosa Chaat">
+        <h2 style="font-family: cursive;">Chaat Specials</h2>
+      </div>
+      <ul class="menu-list" style="font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;">
+        <li><span>Dahi Pattice</span><span>₹80</span></li>
+        <li><span>Samosa Chat</span><span>₹70</span></li>
+        <li><span>Spl.Amul Samosa Chat</span><span>₹80</span></li>
+        <li><span>Kachori Chat</span><span>₹70</span></li>
+        <li><span>Spl.Amul Kachori Chat</span><span>₹80</span></li>
+        <li><span>Masala Puri</span><span>₹50</span></li>
+        <li><span>Cheese Masala Puri</span><span>₹70</span></li>
+      </ul>
+    </div>
+
+    <!-- 🧀 Chaat Section 2 -->
+    <div class="menu-category">
+      <div class="menu-header">
+        <img src="images/cheesdabeli.png" alt="Dabeli">
+        <h2 style="font-family: cursive;">Chaat</h2>
+      </div>
+      <ul class="menu-list" style="font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;">
+        <li><span>Ragada Puri</span><span>₹50</span></li>
+        <li><span>Sev Puri</span><span>₹60</span></li>
+        <li><span>Spl.Amul Ragada Pattice</span><span>₹70</span></li>
+        <li><span>Spl.Amul Ragada Pattice</span><span>₹80</span></li>
+        <li><span>Sev Batata Puri</span><span>₹70</span></li>
+        <li><span>S.P.D.P</span><span>₹70</span></li>
+        <li><span>Dahi Puri</span><span>₹70</span></li>
+        <li><span>Bombay Sev Puri</span><span>₹70</span></li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+
+  <section class="party-note">
+  <strong style="color: black;">Party orders are also accepted.</strong>
+  <p class="big-text">Contact us now to customize your party menu!</p>
+  <a href="contact.html" class="contact-btn">Contact Us</a>
+</section>
+
+
+
+   <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-about">
+        <img src="images/logo2.png" alt="Ganesh Bhel Logo" />
+        <p>Serving authentic flavors and freshness since day one. Visit us for a taste you'll never forget.</p>
+      </div>
+      <div class="footer-links">
+        <h3>Quick Links :</h3>
+        <ul>
+          <a href="index.html" style="color: white;">Home</a><br>
+          <a href="about.html" style="color: white;">About</a><br>
+          <a href="menu.html" style="color: white;">Menu</a><br>
+          <a href="contact.html" style="color: white;">Contact</a>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h3>Contact Us :</h3>
+
+        <p>Phone: +91 8459824973</p>
+        <p>Address: Shop No 3, Garli Heritage, Masulkar Colony, Ajmera, Pimpri, Pune-18</p>
+      </div>
+      <div class="footer-social">
+        <h3>Follow Us :</h3>
+        <a href="https://wa.me/918459824974" target="_blank"><i class="fab fa-whatsapp fa-2x"></i></a>
+        <a href="https://www.instagram.com/ganeshbhel" target="_blank"><i class="fab fa-instagram fa-2x"></i></a>
+        <a href="https://www.facebook.com/ganeshbhel" target="_blank"><i class="fab fa-facebook fa-2x"></i></a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Ganesh Bhel | Designed & Developed by <strong>Guru Software Solutions</strong> | All Rights Reserved.</p>
+
+    </div>
+  </footer>
+
+
+</body>

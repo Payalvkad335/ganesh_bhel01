@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ganesh Bhel</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/png" href="images/logo2.png" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+
+<body class="bg-slider">
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">
+      <img src="images/logo2.png" alt="Ganesh Bhel Logo" />
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html" >Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="contact.html">Contact</a></li> 
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Open Menu">
+      <span id="hambIcon">&#9776;</span>
+    </button>
+  </nav>
+     
+
+  
+  <section class="hero">
+  <div class="hero-overlay">
+    
+    <h2 class="falling-text" style="font-size: 45px; font-family: cursive;"> Welcome&nbsp;to&nbsp;Ganesh&nbsp;Bhel</h2>
+
+<script>
+  // Split text into spans for letter animation
+  const text = document.querySelector('.falling-text');
+  const letters = text.textContent.split('');
+  text.textContent = '';
+  letters.forEach(letter => {
+    const span = document.createElement('span');
+    span.textContent = letter;
+    text.appendChild(span);
+  });
+</script>
+
+
+    <p class="caption" style="font-size: 40px;color: yellow;font-size: 24px;"><marquee>"Experience the true taste of freshness and flavor at Ganesh Bhel!"</marquee></p>
+  </div>
+</section>
+
+ 
+
+<!-- Food Showcase Section -->
+<section class="food-showcase">
+  <h2 class="showcase-title">Our Signature Specials 🍴</h2>
+  <div class="carousel">
+    <div class="slide-track">
+      <div class="slide"><img src="images/panipuri2.png" alt="Pani Puri"></div>
+      <div class="slide"><img src="images/shevpuri.png" alt="Shev Puri"></div>
+      <div class="slide"><img src="images/samosachat2.png" alt="Samosa Chaat"></div>
+      <div class="slide"><img src="images/dahipuri2.png" alt="Dahi Puri"></div>
+      <div class="slide"><img src="images/cheesdabeli2.png" alt="Cheese Dabeli"></div>
+      <div class="slide"><img src="images/olibhel.png" alt="Bhel Puri"></div>
+
+      <!-- Repeat for smooth loop -->
+      <div class="slide"><img src="images/panipuri2.png" alt="Pani Puri"></div>
+      <div class="slide"><img src="images/shevpuri.png" alt="Shev Puri"></div>
+      <div class="slide"><img src="images/samosachat2.png" alt="Samosa Chaat"></div>
+      <div class="slide"><img src="images/dahipuri2.png" alt="Dahi Puri"></div>
+      <div class="slide"><img src="images/cheesdabeli2.png" alt="Cheese Dabeli"></div>
+      <div class="slide"><img src="images/bhelpuri.png" alt="Bhel Puri"></div>
+    </div>
+  </div>
+</section>
+  
+ <!-- Menu -->
+<div class="menu-container" id="menu">
+  <h1 class="menu-heading">“Ganesh Bhel: Where Every Chaat is a Celebration”</h1>
+
+  <div class="menu-grid">
+
+    <div class="flip-card">
+      <div class="flip-inner">
+        <div class="flip-front">
+          <img src="images/samosachat.png" alt="Samosa Chaat" />
+          <h2>Samosa Chaat</h2>
+          <p style="color: black;">Golden samosas crushed and topped with chutneys, curd, onions, and sev.</p>
+          
+        </div>
+        <div class="flip-back">
+          <h2>Samosa Chaat</h2>
+          <p style="color: black;">Classic Indian chaat combining crisp samosas, curd, chutneys, and spices. A spicy, tangy delight!</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="flip-card">
+      <div class="flip-inner">
+        <div class="flip-front">
+          <img src="images/shevpuri.png" alt="Mumbai Shevpuri" />
+          <h2>Mumbai Shevpuri</h2>
+          <p style="color: black;">Spicy, tangy, and crispy Shevpuri with Mumbai’s street-style flavor.</p>
+          
+        </div>
+        <div class="flip-back">
+          <h2>Mumbai Shevpuri</h2>
+          <p style="color: black;">Loaded with chutneys, veggies, and sev – the authentic Mumbai snack that never disappoints!</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="flip-card">
+      <div class="flip-inner">
+        <div class="flip-front">
+          <img src="images/dahipuri.png" alt="Dahi Puri" />
+          <h2>Dahi Puri</h2>
+          <p style="color: black;">Stuffed puris filled with potatoes, curd, chutneys, and sev – a creamy delight!</p>
+          
+        </div>
+        <div class="flip-back">
+          <h2>Dahi Puri</h2>
+          <p style="color: black;">Soft puris, cool curd, and tangy chutneys – the perfect mix of textures and flavors!</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="flip-card">
+      <div class="flip-inner">
+        <div class="flip-front">
+          <img src="images/olibhel.png" alt="Dahi Puri" />
+          <h2>Oli Bhel</h2>
+          <p style="color: black;">Stuffed puris filled with potatoes, curd, chutneys, and sev – a creamy delight!</p>
+          
+        </div>
+        <div class="flip-back">
+          <h2>Oli Bhel</h2>
+          <p style="color: black;">Soft puris, cool curd, and tangy chutneys – the perfect mix of textures and flavors!</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="flip-card">
+      <div class="flip-inner">
+        <div class="flip-front">
+          <img src="images/dahipattis.png" alt="Dahi Puri" />
+          <h2>Dahi Pattice</h2>
+          <p style="color: black;">crispy from the patty, creamy from the curd, and tangy from the chutneys!</p>
+          
+        </div>
+        <div class="flip-back">
+          <h2>Dahi Pattice</h2>
+          <p style="color: black;">Crispy potato patties served with fresh curd, tangy chutneys, and a sprinkle of sev & spices.
+    A perfect balance of flavors that melt in your mouth!</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="flip-card">
+      <div class="flip-inner">
+        <div class="flip-front">
+          <img src="images/kachori.png" alt="Dahi Puri" />
+          <h2>Kachori Chat</h2>
+          <p style="color: black;">Crispy kachoris topped with curd, chutneys & sev — a spicy, sweet, and tangy street food treat!</p>
+          
+        </div>
+        <div class="flip-back">
+          <h2>Kachori Chat</h2>
+          <p style="color: black;">Crispy, golden kachoris topped with cool curd, tangy tamarind chutney, spicy green chutney, chopped onions, sev, and fresh coriander — a burst of flavors in every bite!</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="flip-card">
+      <div class="flip-inner">
+        <div class="flip-front">
+          <img src="images/spdp.png" alt="Dahi Puri" />
+          <h2>S.P.D.P</h2>
+          <p style="color: black;"> Crispy puris filled with potato, chutneys, curd, and sev — a perfect blend of spicy, sweet, and tangy flavors!</p>
+          
+        </div>
+        <div class="flip-back">
+          <h2>S.P.D.P</h2>
+          <p style="color: black;">A mouthwatering Maharashtrian street food favorite!
+                  Crispy puris stuffed with boiled potatoes, tangy chutneys, fresh curd, and topped with 
+                  lots of sev and spices — a perfect chatpata mix of sweet, spicy, and crunchy flavors!</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="flip-card">
+      <div class="flip-inner">
+        <div class="flip-front">
+          <img src="images/panipuri2.png" alt="Dahi Puri" />
+          <h2>Pani Puri</h2>
+          <p style="color: black;"> The most loved Indian street food — crispy hollow puris filled with spicy tangy water, mashed potatoes, boondi, and sweet chutney.
+                 </p>
+          
+        </div>
+        <div class="flip-back">
+          <h2>Pani Puri</h2>
+          <p style="color: black;"> Crispy puris filled with spicy, tangy water, mashed potatoes, and chutneys — India’s favorite street food delight!</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Add remaining cards similarly -->
+
+  </div>
+</div>
+
+
+ <section class="party-note">
+  <strong style="color: black;">Party orders are also accepted.</strong>
+  <p class="big-text">Contact us now to customize your party menu!</p>
+  <a href="contact.html" class="contact-btn">Contact Us</a>
+</section>
+
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-about">
+        <img src="images/logo2.png" alt="Ganesh Bhel Logo" />
+        <p>Serving authentic flavors and freshness since day one. Visit us for a taste you'll never forget.</p>
+      </div>
+      <div class="footer-links">
+        <h3>Quick Links :</h3>
+        <ul>
+          <a href="index.html" style="color: white;">Home</a><br>
+          <a href="about.html" style="color: white;">About</a><br>
+          <a href="menu.html" style="color: white;">Menu</a><br>
+          <a href="contact.html" style="color: white;">Contact</a>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h3>Contact Us :</h3>
+        <p>Phone: +91 8459824973</p>
+        <p>Address: Shop No 3, Garli Heritage, Masulkar Colony, Ajmera, Pimpri, Pune-18</p>
+      </div>
+      <div class="footer-social">
+        <h3>Follow Us :</h3>
+        <a href="https://wa.me/918459824974" target="_blank"><i class="fab fa-whatsapp fa-2x"></i></a>
+        <a href="https://www.instagram.com/ganeshbhel" target="_blank"><i class="fab fa-instagram fa-2x"></i></a>
+        <a href="https://www.facebook.com/ganeshbhel" target="_blank"><i class="fab fa-facebook fa-2x"></i></a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Ganesh Bhel | Designed & Developed by <strong>Guru Software Solutions</strong> | All Rights Reserved.</p>
+
+    </div>
+  </footer>
+
+  <!-- Navbar Toggle -->
+  <script>
+    document.querySelector(".hamburger").onclick = () => {
+      document.querySelector(".nav-links").classList.toggle("active");
+    };
+  </script>
+
+</body>
+</html>
